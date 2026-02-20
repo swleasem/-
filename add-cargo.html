@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Добавить груз — Della.kz</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@3.3.2/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="js/cargo.js" defer></script>
+</head>
+<body class="flex items-center justify-center min-h-screen">
+  <div class="card w-full max-w-md">
+    <h2 class="text-3xl font-bold mb-8" style="color: #d4af37; font-family: 'Georgia', serif;">Добавить груз</h2>
+    <form id="cargoForm" class="flex flex-col gap-4">
+      <input type="text" id="type" placeholder="Тип груза" required>
+      <input type="text" id="from" placeholder="Откуда" required>
+      <input type="text" id="to" placeholder="Куда" required>
+      <input type="text" id="weight" placeholder="Вес (кг)" required>
+      <button type="submit" class="btn w-full">Добавить груз</button>
+    </form>
+    <p id="cargoMessage" class="text-green-500 mt-4 text-center font-semibold"></p>
+  </div>
+</body>
+</html>

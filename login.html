@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вход — Della.kz</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@3.3.2/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="js/auth.js" defer></script>
+</head>
+<body class="flex items-center justify-center min-h-screen">
+  <div class="card w-full max-w-sm">
+    <h2 class="text-3xl font-bold mb-8" style="color: #d4af37; font-family: 'Georgia', serif;">Вход</h2>
+    <form id="loginForm" class="flex flex-col gap-4">
+      <input type="email" id="email" placeholder="Email" required>
+      <input type="password" id="password" placeholder="Пароль" required>
+      <button type="submit" class="btn w-full">Войти</button>
+      <p class="text-center text-sm" style="color: #666; margin-top: 10px;">
+        Нет аккаунта? <a href="register.html" style="color: #d4af37; font-weight: 600;">Регистрация</a>
+      </p>
+    </form>
+    <p id="loginError" class="text-red-500 mt-4 text-center"></p>
+  </div>
+</body>
+</html>

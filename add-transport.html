@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Добавить транспорт — Della.kz</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@3.3.2/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="js/transport.js" defer></script>
+</head>
+<body class="flex items-center justify-center min-h-screen">
+  <div class="card w-full max-w-md">
+    <h2 class="text-3xl font-bold mb-8" style="color: #d4af37; font-family: 'Georgia', serif;">Добавить транспорт</h2>
+    <form id="transportForm" class="flex flex-col gap-4">
+      <input type="text" id="vehicleType" placeholder="Тип транспорта" required>
+      <input type="text" id="capacity" placeholder="Грузоподъемность (кг)" required>
+      <input type="text" id="location" placeholder="Текущее местоположение" required>
+      <button type="submit" class="btn w-full">Добавить транспорт</button>
+    </form>
+    <p id="transportMessage" class="text-green-500 mt-4 text-center font-semibold"></p>
+  </div>
+</body>
+</html>

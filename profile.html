@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Личный кабинет — Della.kz</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@3.3.2/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="js/profile.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Личный кабинет</h1>
+      <nav>
+        <a href="index.html">Главная</a>
+        <a href="add-cargo.html">Добавить груз</a>
+        <a href="add-transport.html">Добавить транспорт</a>
+        <button id="logoutBtn" class="btn" style="padding: 10px 20px; font-size: 12px;">Выход</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-transition">
+    <div class="container">
+      <h2>Мои публикации</h2>
+      
+      <h3>Грузы</h3>
+      <div id="myCargoList" class="grid-3"></div>
+
+      <h3>Транспорт</h3>
+      <div id="myTransportList" class="grid-3"></div>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 Della.kz | Платформа логистики и доставки
+  </footer>
+</body>
+</html>

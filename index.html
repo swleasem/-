@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NexusBridgeLog</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@3.3.2/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="js/main.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <h1>NexusBridgeLog</h1>
+      <nav>
+        <a href="index.html">Главная</a>
+        <a href="add-cargo.html">Добавить груз</a>
+        <a href="add-transport.html">Добавить транспорт</a>
+        <a href="login.html">Вход</a>
+        <a href="profile.html">Кабинет</a>
+        <a href="admin.html">Админ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-transition">
+    <div class="container">
+      <h2>Поиск грузов и транспорта</h2>
+      
+      <div class="search-section">
+        <div class="flex">
+          <input type="text" id="searchCargo" placeholder="Введите тип груза...">
+          <button id="searchBtn" class="btn">Найти груз</button>
+        </div>
+      </div>
+
+      <h3>Доступные предложения</h3>
+      <div id="cargoList" class="grid-3"></div>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 NexusBridgeLog | Платформа логистики и доставки
+  </footer>
+</body>
+</html>
